@@ -1,0 +1,37 @@
+{
+  "id": "auras-t20",
+  "title": "Tormenta20 — Auras",
+  "description": "Transforme habilidades em auras com cor e raio configuráveis, compartilhando efeitos com aliados dentro da área.",
+  "version": "0.2.4",
+  "compatibility": {
+    "minimum": "14.370"
+  },
+  "authors": [
+    {
+      "name": "Mesas do Angorá"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/auras-0.2.2.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.6.7"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/Angorazin/auras-t20",
+  "manifest": "https://github.com/Angorazin/auras-t20/releases/latest/download/module.json",
+  "download": "https://github.com/Angorazin/auras-t20/releases/download/v0.2.4/auras-t20-0.2.4.zip",
+  "bugs": "https://github.com/Angorazin/auras-t20/issues",
+  "changelog": "https://github.com/Angorazin/auras-t20/releases",
+  "readme": "README.md"
+}
